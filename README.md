@@ -88,5 +88,5 @@ AED-EcoPoint/
 
 ## 8. Manuales Adjuntos
 
-* **`Manual_de_instalacion.pdf`:** Guía técnica de despliegue local (XAMPP, backend y frontend).
-* **`Manual_de_usuario.pdf`:** Guía funcional ilustrada de todas las pantallas de la aplicación.
+* 📄 **[`docs/Manual_de_instalacion.pdf`](docs/Manual_de_instalacion.pdf):** Guía técnica de despliegue local (XAMPP, backend y frontend).
+* 📄 **[`docs/Manual_de_usuario.pdf`](docs/Manual_de_usuario.pdf):** Guía funcional ilustrada de todas las pantallas de la aplicación.
