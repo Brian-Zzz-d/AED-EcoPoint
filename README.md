@@ -82,7 +82,11 @@ AED-EcoPoint/
 ├── frontend/       # Cliente Web React + Vite
 ├── docs/           # Diagramas (E/R, Relacional, UML) y script ecopoint.sql
 └── README.md       # Documentación técnica del proyecto
-8. Manuales Adjuntos
+
+---
+
+## 8. Manuales Adjuntos
 Manual_de_instalacion.pdf: Guía técnica de despliegue local (XAMPP, backend y frontend).
 
 Manual_de_usuario.pdf: Guía funcional ilustrada de todas las pantallas de la aplicación.
+
