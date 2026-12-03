@@ -111,5 +111,5 @@ AED-EcoPoint/
 └── README.md       # Documentación técnica del proyecto
 ```
 
-* 📄 **[`docs/AED - Manual de instalacion - Brian Barrera Romero.pdf`](docs/AED%20-%20Manual%20de%20instalacion%20-%20Brian%20Barrera%20Romero.pdf):** Guía técnica de despliegue local (XAMPP, backend y frontend).
+* 📄 **[`docs/AED - Manual de instalación - Brian Barrera Romero.pdf`](docs/AED%20-%20Manual%20de%20instalaci%C3%B3n%20-%20Brian%20Barrera%20Romero.pdf):** Guía técnica de despliegue local (XAMPP, backend y frontend).
 * 📄 **[`docs/AED - Manual de usuario - Brian Barrera Romero.pdf`](docs/AED%20-%20Manual%20de%20usuario%20-%20Brian%20Barrera%20Romero.pdf):** Guía funcional ilustrada de todas las pantallas de la aplicación.
